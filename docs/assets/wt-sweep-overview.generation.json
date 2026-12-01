@@ -1,0 +1,142 @@
+{
+  "schema": "wt-sweep.illustration-generation/1",
+  "visual": "wt-sweep-overview",
+  "generated_on": "2026-12-01",
+  "source_revision": "ce89bf76dceee5f9e3ec0a9d56e00f2ea4ecbbc6",
+  "model": "gemini-3-pro-image",
+  "cli_sha256": "8f9e76dccdd753d0bd14facc6cc7bd7c32934e88913f2a303ff6560b12a24524",
+  "request": {
+    "aspect_ratio": "3:2",
+    "image_size": "provider default",
+    "input": "public text brief only"
+  },
+  "budget": {
+    "automatic_image_attempt_ceiling": 2,
+    "image_requests_observed": 2,
+    "successful_final_image_responses": 2,
+    "remaining_image_attempts": 0,
+    "no_additional_call_planned": true
+  },
+  "attempts": [
+    {
+      "logical_call": 1,
+      "model": "gemini-3-pro-image",
+      "exit_code": 0,
+      "elapsed_s": 18.061,
+      "image_file_returned": true,
+      "prompt_sha256": "176e6e3c46221f285b729330dd18af6710f7ae4df28be80c78aff4f307349921",
+      "provider_request": true,
+      "prompt": {
+        "path": "prompts/wt-sweep-overview-attempt-01.en.txt",
+        "sha256": "176e6e3c46221f285b729330dd18af6710f7ae4df28be80c78aff4f307349921"
+      },
+      "native": {
+        "path": "history/wt-sweep-overview-attempt-01.jpg",
+        "mime": "image/jpeg",
+        "width": 1264,
+        "height": 848,
+        "bytes": 806881,
+        "sha256": "118cc94798322a96979b333c0866392f3dbfdbee76cfcba148b5f2fd4bd18c91"
+      },
+      "outcome": "rejected: extra arrows and a loop in pictograms"
+    },
+    {
+      "logical_call": 2,
+      "model": "gemini-3-pro-image",
+      "exit_code": 0,
+      "elapsed_s": 19.646,
+      "image_file_returned": true,
+      "prompt_sha256": "44f151bcc30299150db47e90d814ebad7828929443ceae1d90017b7ceb906452",
+      "provider_request": true,
+      "prompt": {
+        "path": "prompts/wt-sweep-overview.en.txt",
+        "sha256": "44f151bcc30299150db47e90d814ebad7828929443ceae1d90017b7ceb906452"
+      },
+      "native": {
+        "path": "wt-sweep-overview.jpg",
+        "mime": "image/jpeg",
+        "width": 1264,
+        "height": 848,
+        "bytes": 803606,
+        "sha256": "cd81a340430621e6b89b2b9f5fa8e01e942384c2b9e60b3210f333db80f583ec"
+      },
+      "outcome": "accepted after assistant visual review"
+    }
+  ],
+  "prompt": {
+    "path": "prompts/wt-sweep-overview.en.txt",
+    "sha256": "44f151bcc30299150db47e90d814ebad7828929443ceae1d90017b7ceb906452"
+  },
+  "delivered": {
+    "path": "wt-sweep-overview.jpg",
+    "mime": "image/jpeg",
+    "width": 1264,
+    "height": 848,
+    "bytes": 803606,
+    "sha256": "cd81a340430621e6b89b2b9f5fa8e01e942384c2b9e60b3210f333db80f583ec"
+  },
+  "normalization": "JPEG bytes originally written with .png extension, retained byte-for-byte as .jpg. No crop, retouching or upscaling.",
+  "qa": {
+    "status": "accepted",
+    "reviewer": "assistant visual self-review",
+    "views": [
+      "native 1264 x 848",
+      "1000 px display width",
+      "delivered file reopened after integration"
+    ],
+    "observed": [
+      "All closed-inventory text present and readable",
+      "Exactly four directed inter-card connectors with correct endpoints",
+      "No arrows within icons or between verdicts, no loops",
+      "Retention priority, C1-C5 and usage caveat preserved",
+      "Local-note example remains keep",
+      "Read-only and APFS limits present"
+    ],
+    "cosmetic_deviations": [
+      "Graphite connectors with orange endpoints",
+      "Monospace secondary text"
+    ],
+    "not_verified": [
+      "Independent review",
+      "Live GitHub browser rendering",
+      "Product runtime for this documentation change"
+    ]
+  },
+  "integration": [
+    "../../README.md"
+  ],
+  "retained_variants": [
+    "../../README.fr.md uses storage-review.jpg",
+    "Existing technical SVG, Mermaid sources, screenshots and historical images unchanged"
+  ],
+  "pricing": {
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3-pro-image",
+    "checked_on": "2026-12-01",
+    "tier": "standard 1K/2K image output",
+    "usd_per_image": 0.134,
+    "incremental_image_output_estimate_usd": 0.134,
+    "this_visual_cumulative_estimate_usd": 0.268,
+    "historical_four_image_estimate_usd": 0.536,
+    "combined_recorded_image_output_estimate_usd": 0.804,
+    "excluded": [
+      "input",
+      "text and thinking",
+      "grounding",
+      "taxes"
+    ],
+    "provider_billed_usage": "UNKNOWN; CLI does not expose provider usage metadata"
+  },
+  "validation": {
+    "local_relative_links_and_anchors_checked": 53,
+    "image_and_prompt_hashes": "pass",
+    "jpeg_mime_and_dimensions": "pass",
+    "native_bytes_preserved": "pass",
+    "scoped_files": 9,
+    "french_readme_and_technical_assets_unchanged": "pass",
+    "public_text_privacy_scan": "pass",
+    "original_checkout_file_index_and_status_snapshot": "unchanged",
+    "git_diff_check": "pass",
+    "sync_ai_check": "22 files in sync, native activation UNKNOWN",
+    "runtime_tests": "not run for this documentation-only change"
+  }
+}

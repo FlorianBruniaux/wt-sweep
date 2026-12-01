@@ -2,12 +2,30 @@
 
 [Documentation index](../README.md) · [Project overview](../../README.md)
 
-## Current README infographic
+## Current English README infographic
+
+![Choose scope, collect evidence, classify conservatively, then review the report.](wt-sweep-overview.jpg)
+
+Generated on 2026-12-01 with Gemini 3 Pro Image in an ivory, graphite and orange
+paper style. The reviewed second response is a native 1264 × 848 JPEG. Only the
+English README uses it. No crop, retouching or upscaling was applied.
+
+The [source facts and provenance](wt-sweep-overview.md) connect each claim to the
+public revision, explain the four arrows and record the rejected first response.
+The [accepted prompt](prompts/wt-sweep-overview.en.txt) and
+[generation record](wt-sweep-overview.generation.json) retain the closed text
+inventory, hashes, review limits and cost estimate. This session used two image
+calls, estimated at $0.268 for image output alone. Actual billed usage is unknown.
+
+The French README keeps the previous image below. Existing Mermaid diagrams,
+the technical SVG and HTML screenshots are retained.
+
+## French README and previous English infographic
 
 ![Find worktrees, measure their size, check Git and local files, then read the review.](storage-review.jpg)
 
-The English and French READMEs open with this Gemini illustration, generated on
-2026-10-09. It follows the dark technical graphics in the locally inspected
+The French README retains this Gemini illustration, generated on 2026-10-09.
+The English README used it before the replacement above. It follows the dark technical graphics in the locally inspected
 yt-insights and Paper Insights READMEs. Agent Router informed the short product
 promise, command examples and separation between workflow and evidence.
 Only the text brief was sent to Gemini, without private repository data.

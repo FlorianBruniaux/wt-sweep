@@ -21,7 +21,7 @@
 [![Runtime: macOS](https://img.shields.io/badge/Runtime-macOS-597ee5)](docs/getting-started.md#prerequisites)
 [![License: FSL-1.1-ALv2](https://img.shields.io/badge/License-FSL--1.1--ALv2-597ee5)](LICENSE.md)
 
-![Worktree Sweep: find repositories and worktrees, measure disk sizes, check Git history and local files, then read an HTML, text or JSON report. Verdicts are keep, verify and cleanup_candidate; measured size is not recoverable space.](docs/assets/storage-review.jpg)
+![Worktree Sweep: you choose the scope and integration refs, the CLI discovers and collects evidence, then classifies keep, verify or cleanup_candidate before human review. Retention reasons take priority. Disk sizes do not establish APFS savings, and backup, restore and removal remain unavailable.](docs/assets/wt-sweep-overview.jpg)
 
 A local macOS CLI that brings **paths, branches, disk sizes and Git evidence**
 into one report. No AI model, service or forge account is needed.
