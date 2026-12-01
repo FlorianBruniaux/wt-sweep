@@ -1,0 +1,78 @@
+Create ONE polished technical DATA INFOGRAPHIC for the public Worktree Sweep project README. Landscape 3:2, native high resolution. This is an explanatory engineering poster, not a screenshot or decorative scene. All visible text is ENGLISH, exactly as listed below.
+
+EDITORIAL VISUAL STYLE
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Strong bold condensed headlines resembling Barlow Condensed, clean IBM Plex Sans style body, IBM Plex Mono style technical identifiers. Dark text on paper and on orange. Fine graphite pencil sketches, crisp geometry, modest card corner radii, thin charcoal borders, hard offset shadows, small orange industrial brick markers. Generous gutters and outer margins, subtle paper grain. Purposeful small static graphite sketches: a person beside three plain closed folders for choosing scope, one magnifying glass resting beside ONE plain closed folder for discovery, one plain document beside a disk platter for collection, and a person holding ONE document for review. The sketches contain NO arrows, NO arrowheads, NO connector lines, NO circular motion, NO mini workflow and NO branching graph. Document interiors have plain parallel strokes only, with no symbols or labels. Folders contain no internal marks. Sketches are static objects, not miniature diagrams. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, broom, trash can, recycling, money, client branding or logos. Only the classification panel has a saturated orange background. Other orange appears as small brick markers and thin connectors. The result should feel like a contemporary engineering field guide.
+
+CANVAS AND HIERARCHY
+This is a FINISHED PUBLICATION, never an annotated layout or wireframe. No percentages, measurement guides, construction labels, coordinates or connector IDs may appear. Top: a small product eyebrow, a huge left-aligned two-line headline and a subtitle. Then a row of three equal preparation cards. Middle: a wide orange classification panel on the left, and a narrower human review card on the right. The orange panel contains three equal paper verdict cards side by side, with the classification priority stated above them. Bottom: three compact explanatory cards for a local-work example, disk interpretation and product boundaries. A thin source footer below. Every body line must be comfortable to read at 1000 pixels display width. Keep generous breathing room and avoid tiny print. Preserve each verdict identifier on one unbroken line.
+
+CLOSED VISIBLE TEXT INVENTORY
+Each quoted string below occurs exactly ONCE except the word keep, which occurs once as the verdict and once inside the example sentence. Layout descriptions are instructions, not text to print.
+
+Eyebrow: "WORKTREE SWEEP"
+Main headline: "Find the space. Preserve the work."
+Subtitle: "A local review, from chosen scope to explicit evidence."
+
+First preparation card:
+"01 · YOU CHOOSE"
+"Repository or explicit roots"
+"Confirm integration refs"
+
+Second preparation card:
+"02 · CLI DISCOVERS"
+"Git families and worktrees"
+"Coverage gaps stay visible"
+
+Third preparation card:
+"03 · CLI COLLECTS"
+"Git history + local files"
+"Optional disk measurements"
+
+Orange classification panel:
+"04 · CLI CLASSIFIES"
+"Retention reasons take priority"
+First inner paper verdict card:
+"keep"
+"Retention reason found"
+Second inner paper verdict card:
+"verify"
+"Required evidence missing"
+Third inner paper verdict card:
+"cleanup_candidate"
+"All C1-C5 satisfied"
+"Usage still to confirm"
+Closing line within orange panel:
+"A candidate does not authorize removal"
+
+Human review card:
+"05 · YOU REVIEW"
+"HTML · text · JSON"
+"Read reasons and gaps"
+"Choose the next checks"
+
+Bottom example card:
+"EXAMPLE · LOCAL WORK"
+"HEAD matches the target"
+"Untracked note remains: keep"
+
+Bottom disk card:
+"DISK IS AN OBSERVATION"
+"Logical + allocated sizes"
+"APFS savings remain unknown"
+
+Bottom scope card:
+"READ-ONLY · macOS"
+"Finite budgets preserve unknowns"
+"No backup, restore or removal"
+
+Footer:
+"github.com/FlorianBruniaux/wt-sweep"
+"apply remains unavailable"
+
+EXACT CONNECTOR INVENTORY
+Acyclic reading flow, not a timing diagram. Exactly FOUR directed arrows on the whole canvas. One rightward arrow from YOU CHOOSE to CLI DISCOVERS. One rightward arrow from CLI DISCOVERS to CLI COLLECTS. One clean elbow arrow from the bottom of CLI COLLECTS down and left into the top edge of the orange CLI CLASSIFIES panel, routed through the gap without crossing text or any other card. One rightward arrow from the right edge of CLI CLASSIFIES to the left edge of YOU REVIEW. Use single connectors with clear arrowheads and small orange square endpoints. No duplicate arrows, loops, return paths, connectors between verdict cards, branches to example cards, or other arrows. This exact four-arrow limit includes EVERY pictogram and pencil sketch: never hide an extra arrow in an icon. No arrows inside any card. The four inter-card connectors specified above are the ONLY directed marks. The three verdicts are alternative classifications, never sequential actions. The three bottom cards have NO connectors.
+
+PUBLIC SOURCE FACTS AND GUARDRAILS
+The CLI discovers Git families in a user-selected scope, then collects bounded current evidence and applies deterministic judgement. The human confirms integration refs and reviews saved HTML, text and JSON reports. Disk measurement is optional and cannot establish recoverable APFS space. C1-C5 cover a present linked worktree with fresh identity/protection/operation checks, verified integration into an explicit target, complete clean local state, covered private history, and consistent current evidence. A positive retention reason wins even with missing evidence. A candidate requires no retention reason and all five conditions. The verify description means a required condition is unestablished, including inconsistent evidence. Unknown or partial evidence is preserved. Matching HEAD does not preserve untracked files, so the example remains keep. This is a local read-only macOS CLI. Backup, restore and removal are unavailable. No AI is required to compute verdicts. Do not depict an assistant deciding eligibility, live forge checks, guaranteed complete discovery, automatic cleanup or disk savings. Do not print these source explanations.
+
+Print exactly the closed visible inventory, including spelling, punctuation and case, with no added numbers, captions, annotations, initials, badges, watermark or statistics. There is no functional relationship to another project. Everything needed is in this brief, do not browse or invent.

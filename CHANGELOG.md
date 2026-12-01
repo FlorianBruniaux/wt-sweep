@@ -6,7 +6,14 @@
 
 ## [Unreleased]
 
-<!-- unreleased-updated: 2026-11-05 -->
+<!-- unreleased-updated: 2026-12-01 -->
+
+### Changed
+
+- Replace the English README infographic with an ivory, graphite and orange
+  evidence-review flow. Preserve the French README visual and technical diagrams.
+  Record public source facts, both Gemini attempts, prompts, native hashes and
+  visual checks alongside the image. No runtime or cleanup behavior changes.
 
 ### Fixed
 
